@@ -1162,13 +1162,14 @@ p {
 	padding: 26px 48px 24px;
 	border-top: 1px solid rgba(255, 255, 255, 0.08);
 	display: flex;
-	align-items: flex-start;
+	align-items: center;
 	gap: 14px;
 	font-size: 14px;
 	font-weight: 400;
 	line-height: 1.6;
 	color: rgba(255, 255, 255, 0.55);
 	text-wrap: pretty;
+	flex-wrap: wrap;
 }
 
 .footer-support-icon {
